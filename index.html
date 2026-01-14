@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title> Financial Cybersecurity</title>
+    <link href="index.css" type="text/css" rel="stylesheet">
+  </head>
+  <body>
+     <div class="Top_Logo">
+        <img src="img/Commonwealth-Bank-Emblem.jpg" alt="Commonwealth Bank Logo" >
+    </div>
+    <div class = "Title">
+      <div class="couple_bg">
+        <img src="img/couple.png">
+        <div class="yellow_bar">
+          <h1>Financial Cybersecurity</h1>
+        </div>
+      </div>
+    </div>
+   
+    <div class="Body">
+      <div class="Introduction">
+        <h2>Introduction</h3>
+        <div class="intro_body">
+          <p>Browsing the internet can expose mobile devices and computers to malware without the user’s knowledge. Malware includes viruses, spyware, and other harmful software that can damage systems, steal personal and financial information, and monitor online activity. Cybercriminals use these tools to make devices vulnerable so they can manipulate accounts, send spam, steal identities, and commit financial fraud. For this reason, staying cautious and informed while using the internet is essential to protecting financial security.</p>
+        </div>
+      </div>
+      <section class="content_bars">
+        <ol>
+          <div class="tip_title">
+            <li><h2>How to Protect Your Devices: Safeguard Your Account</h2></li>
+            <button class="toggle-btn"><img src="img/arrow1.png"></button>
+          </div>
+          <div class="tip_body">  
+            <p>Protecting your devices is the first and most important step in financial cybersecurity. Browsing the internet can expose your computer or mobile device to malware such as viruses, spyware, and ransomware. These programs can steal personal and financial information, monitor online activity, or allow criminals to control your device.</p>
+              <p>To safeguard your account and devices:</p>
+              <ul>
+                <li>Be cautious with links and websites. Avoid clicking on unknown links or pop-ups. Do not open email attachments from unfamiliar senders. Only visit secure websites that start with “https” and show a padlock icon.</li>
+                <li>Install and regularly update security software. Use reputable antivirus and anti-malware programs, and enable a firewall to block unauthorized access.</li>
+                <li>Keep your system up to date. Regularly update your operating system, browser, and applications to fix security vulnerabilities.</li>
+                <li>Use strong passwords and two-factor authentication. Create unique, complex passwords and enable two-factor authentication whenever possible for extra protection.</li>
+                <li>Avoid using public Wi-Fi for banking. If necessary, use a secure VPN when accessing financial accounts.</li>
+              </ul>
+            </div>
+            <div class="tip_title">
+              <li><h2>How to Identify If Your Account Was Compromised</h2></li>
+              <button class="toggle-btn"><img src="img/arrow1.png"></button>
+            </div>
+            <div class="tip_body">  
+              <p>Early detection of unauthorized access can prevent serious financial loss. Warning signs include unfamiliar transactions, unexpected withdrawals or deposits, login alerts you did not request, changes to your personal information, or notifications about password resets. Missing funds or locked accounts can also indicate suspicious activity. Clients should regularly review bank statements and enable real-time alerts to quickly detect any unusual behavior.</p>
+            </div>
+            <div class="tip_title">
+              <li><h2>How to Identify Malware and What to Do</h2></li>
+              <button class="toggle-btn"><img src="img/arrow1.png"></button>
+            </div> 
+            <div class = "tip_body">
+              <p>Malware infections often cause noticeable changes in device behavior. Common signs include slow performance, frequent pop-ups, overheating, unknown apps, or sudden crashes. If malware is suspected, immediately disconnect the device from the internet, run a full antivirus scan, remove any suspicious software, and update all security tools. Avoid logging into financial accounts until the device is confirmed secure.</p>
+            </div>
+            <div class="tip_title">
+              <li><h2>What to Do if Suspicious Activity Is Detected</h2></li>
+              <button class="toggle-btn"><img src="img/arrow1.png"></button>
+            </div>
+            <div class="tip_body">
+              <p>If suspicious financial activity occurs, act immediately. Contact your bank to report the issue and freeze or secure the account. Change all passwords, especially for banking and email accounts, and enable two-factor authentication. Monitor all financial statements closely and consider placing a fraud alert on your credit file. Quick action greatly reduces financial damage and helps prevent further cybercrime.</p>
+            </div>
+          </ol>
+      </section>
+    </div>
+    <footer class="footer">
+      <img src="img/Footer.png">
+      <button class="top"><img src="img/top.png"></button>
+    </footer>
+   <script>
+      document.addEventListener("click", function(e){
+        const btn = e.target.closest(".toggle-btn");
+        if(btn){
+          const title = btn.closest(".tip_title");
+          const content = title.nextElementSibling;
+
+          content.classList.toggle("active");
+          const icon = btn.querySelector("img");
+          
+          icon.src = content.classList.contains("active")
+            ? "img/arrow2.png"
+            : "img/arrow1.png";
+          }
+      });
+      const backToTop = document.querySelector(".top");
+
+      backToTop.addEventListener("click", () => {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });      
+
+    </script>
+
+  </body>
+</html>
